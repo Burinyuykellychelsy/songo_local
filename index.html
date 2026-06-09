@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Songo - Version Locale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🌱 SONGO</h1>
+
+  <div id="info-joueur">
+    Tour du : <span id="joueur-actuel">Joueur 1</span>
+  </div>
+
+  <div id="plateau">
+    <!-- Rangée Joueur 2 (Nord) -->
+    <div class="rangee" id="rangee-j2"></div>
+
+    <!-- Rangée Joueur 1 (Sud) -->
+    <div class="rangee" id="rangee-j1"></div>
+  </div>
+
+  <div id="scores">
+    <span>Joueur 1 : <strong id="score-j1">0</strong></span>
+    <span>Joueur 2 : <strong id="score-j2">0</strong></span>
+  </div>
+
+  <div id="message"></div>
+
+  <button id="btn-restart">Nouvelle partie</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1a3d2b;
+  color: #f5ecd7;
+  text-align: center;
+  padding: 20px;
+}
+h1 {
+  font-size: 2.5rem;
+  color: #c8952a;
+  margin-bottom: 20px;
+}
+#info-joueur {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+}
+#joueur-actuel {
+  font-weight: bold;
+  color: #6ee89b;
+}
+#plateau {
+  display: inline-block;
+  background: #6b3a1f;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 10px auto;
+}
+.rangee {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin: 10px 0;
+  justify-content: center;
+}
+.case {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #1a0c04;
+  border: 2px solid #c47b3a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.case:hover {
+  transform: scale(1.1);
+  border-color: #f0c040;
+}
+.graines {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3px;
+  width: 50px;
+}
+.graine {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #c8952a;
+}
+#scores {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 16px 0;
+  font-size: 1.1rem;
+}
+#scores strong {
+  color: #c8952a;
+  font-size: 1.4rem;
+}
+#message {
+  min-height: 40px;
+  font-size: 1rem;
+  color: #a8e8c0;
+  margin: 10px 0;
+}
+#btn-restart {
+  background: #6b3a1f;
+  color: #f5ecd7;
+  border: 1px solid #c47b3a;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+}
+#btn-restart:hover {
+  background: #c47b3a;
+  color: #1a0c04;
+}
+
+
